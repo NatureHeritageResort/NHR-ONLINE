@@ -1,0 +1,121 @@
+Booking_ID,check_in,check_out,Guest_Name,Night,Room_Type,Qty,Pax,Contact,Rate,Plan,Agent,Company,Advance_Date,Advance_amount,Advance_Mode,Status,Entry_Date,Entry_Time,Entry_By
+1,02-Jul-25,03-Jul-25,Deepak Soni,1,Family Suits ,2,5,"7999147120
+",,,NHR,NHR,,0,,CONFIRMED,,,Kapil Bhaiya
+2,12-Jul-25,13-Jul-25,Shriyam Shahdol,1,Deluxe Roome,20,40,nan,,,NHR,NHR,,0,,CONFIRMED,,,Kapil Bhaiya
+3,14-Jul-25,17-Jul-25,Kedar Gore,3,Deluxe Roome,1,1,nan,,,Gyanendra Prajapati,TCF,,0,,CONFIRMED,,,Kapil Bhaiya
+4,15-Jul-25,17-Jul-25,Qamar Qureshi,2,Deluxe Roome,1,1,nan,,,Gyanendra Prajapati,TCF,,0,,CONFIRMED,,,Kapil Bhaiya
+5,15-Jul-25,17-Jul-25,Tahir Ali,2,Deluxe Roome,1,1,nan,,,Gyanendra Prajapati,TCF,,0,,CONFIRMED,,,Kapil Bhaiya
+6,21-Jul-25,22-Jul-25,Harish Jain,1,Deluxe Roome,6,12,9755146111,,,NHR,Haldiram,,0,,CONFIRMED,,,Kapil Bhaiya
+7,08-Aug-25,09-Aug-25,Atul Baghel,1,Deluxe Roome,4,8,nan,,,Rajesh Gamad,NHR,,0,,CONFIRMED,,,Kapil Bhaiya
+8,09-Aug-25,11-Aug-25,Atul Baghel,2,Deluxe Roome,5,10,nan,,,Rajesh Gamad,NHR,,0,,CONFIRMED,,,Kapil Bhaiya
+9,09-Aug-25,10-Aug-25,Jay Prakash,1,Family Suits ,0,0,nan,,,Jay Prakash Soni,NHR,,0,,CONFIRMED,,,Kapil Bhaiya
+10,11-Aug-25,12-Aug-25,Ganesh Singh,1,Deluxe Roome,1,2,nan,,,Commissionar,GST,,0,,CONFIRMED,,,Kapil Bhaiya
+11,14-Aug-25,17-Aug-25,Mayank Thacker,3,Deluxe Roome,13,33,933944668,,,NHR,NHR,,0,,CONFIRMED,,,Kapil Bhaiya
+12,14-Aug-25,30-Aug-25,Navneet Sir,16,Superior Room,1,2,nan,,,NHR,NHR,,0,,CONFIRMED,,,Navneet Sir
+13,15-Aug-25,17-Aug-25,Vikrant Patel,2,Deluxe Roome,2,4,nan,,,Vikrant,My Pleasure Holiday,,0,,CONFIRMED,,,Kapil Bhaiya
+14,15-Aug-25,16-Aug-25,Shubhadeep,1,Deluxe Roome,2,5,8839864298,,,NHR,NHR,,0,,CONFIRMED,,,Kapil Bhaiya
+15,15-Aug-25,17-Aug-25,Manish Namdev,2,Family Suits ,1,4,nan,,,Pankaj,HDFC,,0,,CONFIRMED,,,Kapil Bhaiya
+16,22-Aug-25,30-Aug-25,Vipul Sir,8,Superior Room,1,1,nan,,,nan,NHR,,0,,CONFIRMED,,,nan
+17,23-Aug-25,24-Aug-25,Natwardas Waidhan,1,Deluxe Roome,12,25,7000979586,,,NHR,Satya Travels,,0,,CONFIRMED,,,Kapil Bhaiya
+18,23-Aug-25,24-Aug-25,Shivendra,1,Deluxe Roome,2,4,nan,,,NHR,HDFC,,0,,CONFIRMED,,,Kapil Bhaiya
+19,06-Sep-25,07-Sep-25,Aditya Singh,1,Family Suits ,1,4,9696944144,,,NHR,NHR,,0,,CONFIRMED,,,Kapil Bhaiya
+20,08-Sep-25,09-Sep-25,Akash Nagar,1,Deluxe Roome,2,3,nan,,,Akash,The Tiger Safari,,0,,CONFIRMED,,,Kapil Bhaiya
+21,27-Sep-25,28-Sep-25,Amar Manglani,1,Deluxe Roome,1,3,7000353839,,,NHR,NHR,,0,,CONFIRMED,,,Kapil Bhaiya
+22,30-Sep-25,03-Oct-25,Amit Maurya,3,Family Suits ,1,4,9336605885,,,NHR,NHR,,0,,CONFIRMED,,,Kapil Bhaiya
+23,01-Oct-25,05-Oct-25,Aman Wilson,4,Deluxe Roome,1,1,nan,,,NHR,NHR,,0,,CONFIRMED,,,Kapil Bhaiya
+24,04-Oct-25,06-Oct-25,Richa Ratan,2,Deluxe Roome,3,6,8009000006,,,NHR,NHR,,0,,CONFIRMED,,,Kapil Bhaiya
+25,08-Oct-25,11-Oct-25,INDTIG 071025,3,Deluxe Roome,0,0,nan,,,Vedant,INT,,0,,CONFIRMED,,,Navneet Sir
+26,08-Oct-25,10-Oct-25,Ms Sharmistha Bej,2,Deluxe Roome,1,3,nan,,,Sunil Yadav,NHR,,0,,CONFIRMED,,,Kapil Bhaiya
+27,09-Oct-25,13-Oct-25,Akshay Subramanian,4,Family Suits ,3,6,nan,,,NHR,NHR,,0,,CONFIRMED,,,Kapil Bhaiya
+28,10-Oct-25,12-Oct-25,Ms Padmini Sathe,2,Deluxe Roome,1,1,nan,,,NHR,NHR,,0,,CONFIRMED,,,Kapil Bhaiya
+29,10-Oct-25,15-Oct-25,Sriskandh,5,Family Suits ,2,5,nan,,,NHR,NHR,,0,,CONFIRMED,,,Kapil Bhaiya
+30,10-Oct-25,13-Oct-25,Dhawal Surana,3,Deluxe Roome,5,10,7566737651,,,NHR,Lucky Namdev,,0,,CONFIRMED,,,Kapil Bhaiya
+31,12-Oct-25,16-Oct-25,Shashank Pradip Patel,4,Deluxe Roome,3,6,nan,,,Mukesh Barman,NHR,,0,,CONFIRMED,,,Kapil Bhaiya
+32,13-Oct-25,17-Oct-25,WIW 0510,4,Deluxe Roome,12,16,nan,,,NHR,KVT,,0,,CONFIRMED,,,Navneet
+33,16-Oct-25,24-Oct-25,Prince,8,Deluxe Roome,1,2,nan,,,Harshad,NHR,,0,,CONFIRMED,,,Kapil Bhaiya
+34,19-Oct-25,21-Oct-25,wildlife grp 1,2,Deluxe Roome,12,24,nan,,,RAS,magic india,,0,,CONFIRMED,,,nan
+35,19-Oct-25,21-Oct-25,Samir Chakraborty,2,Deluxe Roome,2,4,nan,,,Sunil Yadav,NHR,,0,,CONFIRMED,,,Kapil Bhaiya
+36,22-Oct-25,25-Oct-25,Sabyanshi Ghosh,3,Deluxe Roome,1,3,9830124072,,,NHR,NHR,,0,,CONFIRMED,,,Kapil Bhaiya
+37,23-Oct-25,27-Oct-25,Sagar,4,Deluxe Roome,2,4,nan,,,Sunil Yadav,NHR,,0,,CONFIRMED,,,Kapil Bhaiya
+38,24-Oct-25,27-Oct-25,Mayuresh,3,Deluxe Roome,2,4,nan,,,Mukesh Barman,NHR,,0,,CONFIRMED,,,Kapil Bhaiya
+39,24-Oct-25,31-Oct-25,Bhavin R Chandarana,7,Deluxe Roome,2,4,nan,,,Sunil Yadav,NHR,,0,,CONFIRMED,,,Kapil Bhaiya
+40,24-Oct-25,25-Oct-25,Rupesh Upadhyay,1,Deluxe Roome,1,2,9303511799,,,NHR,MP Jungle Safari,,0,,CONFIRMED,,,Kapil Bhiya
+41,25-Oct-25,27-Oct-25,Francois Sauvageau,2,Deluxe Roome,1,2,nan,,,RAS,RAS,,0,,CONFIRMED,,,nan
+42,25-Oct-25,28-Oct-25,VJ Sir Banglore,3,Deluxe Roome,2,4,nan,,,Mukesh Barman,NHR,,0,,CONFIRMED,,,Kapil Bhaiya
+43,26-Oct-25,29-Oct-25,Ankit Kankane,3,Deluxe Roome,1,2,nan,,,Ankit Kankane,NHR,,0,,CONFIRMED,,,Kapil Bhaiya
+44,26-Oct-25,27-Oct-25,Gaurav Sharma,1,Deluxe Roome,2,5,8234957545,,,NHR,NHR,,0,,CONFIRMED,,,Kapil Bhaiya
+45,27-Oct-25,31-Oct-25,WIW 1910,4,Deluxe Roome,12,16,nan,,,NHR,KVT,,0,,CONFIRMED,,,Navneet
+46,29-Oct-25,01-Nov-25,INDTIG 281025,3,Deluxe Roome,10,12,nan,,,Vedant,INT,,0,,CONFIRMED,,,Navneet Sir
+47,03-Nov-25,07-Nov-25,WIW 2610,4,Deluxe Roome,12,16,nan,,,NHR,KVT,,0,,CONFIRMED,,,Navneet
+48,05-Nov-25,07-Nov-25,Hitesh Patel,2,Deluxe Roome,1,3,nan,,,Vikrant,NHR,,0,,CONFIRMED,,,Kapil Bhaiya
+49,10-Nov-25,14-Nov-25,WIW 0211,4,Deluxe Roome,12,16,nan,,,NHR,KVT,,0,,CONFIRMED,,,Navneet
+50,11-Nov-25,14-Nov-25,TTT-0325,3,Deluxe Roome,5,10,nan,,,NHR,Active India,,0,,CONFIRMED,,,Navneet
+51,14-Nov-25,16-Nov-25,mr/s Doerr,2,Deluxe Roome,1,2,nan,,,RAS,Alternative tour,,0,,CONFIRMED,,,nan
+52,17-Nov-25,21-Nov-25,WIW 0911,4,Deluxe Roome,0,0,nan,,,NHR,KVT,,0,,CONFIRMED,,,Navneet
+53,19-Nov-25,22-Nov-25,INDTIG 181125,3,Deluxe Roome,0,0,nan,,,Vedant,INT,,0,,CONFIRMED,,,Navneet Sir
+54,20-Nov-25,22-Nov-25,WILDLIFE GRP ,2,Deluxe Roome,0,0,nan,,,RAS,MAGIC INDIA,,0,,CONFIRMED,,,nan
+55,21-Nov-25,23-Nov-25,Amit Gupta,2,Deluxe Roome,25,80,nan,,,NHR,NHR,,0,,CONFIRMED,,,Kapil Bhaiya
+56,22-Nov-25,24-Nov-25,Bajpai Ji,2,Deluxe Roome,0,0,nan,,,SDO Sudhir Mishra Ji,NHR,,0,,CONFIRMED,,,Kapil Bhaiya
+57,24-Nov-25,28-Nov-25,WIW 1611,4,Deluxe Roome,12,16,nan,,,NHR,KVT,,0,,CONFIRMED,,,Navneet
+58,25-Nov-25,27-Nov-25,tiger trails grp,2,Deluxe Roome,3,6,nan,,,Ras,alternative tours,,0,,CONFIRMED,,,nan
+59,26-Nov-25,29-Nov-25,INDTIG 251125,3,Deluxe Roome,10,12,nan,,,Vedant,INT,,0,,CONFIRMED,,,Navneet Sir
+60,29-Nov-25,01-Dec-25,Rajesh Pandey,2,Deluxe Roome,0,0,9811345849,,,NHR,JrnyOn,,0,,CONFIRMED,,,Kapil Bhaiya
+61,01-Dec-25,05-Dec-25,WIW 2311,4,Deluxe Roome,0,0,nan,,,NHR,KVT,,0,,CONFIRMED,,,.
+62,03-Dec-25,04-Dec-25,Anshita Bajpai ,1,Family Suits ,4,16,Marriage,,,NHR,NHR,,0,,CONFIRMED,,,Kapil Bhaiya
+63,03-Dec-25,05-Dec-25,mrs Dullemans,2,Deluxe Roome,1,2,nan,,,RAS,Hi tours,,0,,CONFIRMED,,,nan
+64,04-Dec-25,05-Dec-25,Anshita Bajpai ,1,Family Suits ,24,26,Marriage,,,NHR,NHR,,0,,CONFIRMED,,,Kapil Bhaiya
+65,05-Dec-25,06-Dec-25,Anshita Bajpai ,1,Deluxe Roome,25,100,Marriage,,,NHR,NHR,,0,,CONFIRMED,,,Kapil Bhaiya
+66,06-Dec-25,07-Dec-25,Anshita Bajpai ,1,Family Suits ,4,16,Marriage,,,NHR,NHR,,0,,CONFIRMED,,,Kapil Bhaiya
+67,10-Dec-25,13-Dec-25,Raju Bhai,3,Superior Room,4,6,nan,,,NHR,NHR,,0,,CONFIRMED,,,Kapil Bhaiya
+68,13-Dec-25,16-Dec-25,shri  wedding ,3,Deluxe Roome,25,100,nan,,,RAS,RAS,,0,,CONFIRMED,,,nan
+69,15-Dec-25,19-Dec-25,WIW 0712,4,Deluxe Roome,0,0,nan,,,NHR,KVT,,0,,CONFIRMED,,,Navneet sir
+70,21-Dec-25,24-Dec-25,Thein @ Schroeder,3,Deluxe Roome,1,2,nan,,,NHR,Tiger Journey,,0,,CONFIRMED,,,Navneet
+71,24-Dec-25,26-Dec-25,PELZMANN X 2,2,Deluxe Roome,1,2,nan,,,RAS,ORANGE NXT,,0,,CONFIRMED,,,nan
+72,25-Dec-25,28-Dec-25,Ankit Kankane,3,Deluxe Roome,3,6,nan,,,Ankit Kankane,NHR,,0,,CONFIRMED,,,Kapil Bhaiya
+73,27-Dec-25,30-Dec-25,Deepak,3,Family Suits ,2,8,9822088035,,,NHR,NHR,,0,,CONFIRMED,,,Kapil Bhaiya
+74,30-Dec-25,01-Jan-26,KIRA BODENSCHATZ,2,Deluxe Roome,1,1,nan,,,RAS,ORANGE NEXT,,0,,CONFIRMED,,,nan
+75,04-Jan-26,06-Jan-26,Ankit Kankane,2,Deluxe Roome,1,2,nan,,,Ankit Kankane,NHR,,0,,CONFIRMED,,,Kapil Bhaiya
+76,12-Jan-26,15-Jan-26,MR. HUBMANN X2,3,Deluxe Roome,1,2,nan,,,RAS,INSPIRATION INDIA,,0,,CONFIRMED,,,nan
+77,14-Jan-26,17-Jan-26,INDTIG 130126,3,Deluxe Roome,10,12,nan,,,Vedant,INT,,0,,CONFIRMED,,,Navneet Sir
+78,17-Jan-26,20-Jan-26,Mr. Lars Zetterqvist,3,Deluxe Roome,2,4,nan,,,NHR,Asian Adventure,,0,,CONFIRMED,,,Navneet
+79,19-Jan-26,23-Jan-26,KVT/WIW/1101,4,Deluxe Roome,12,16,nan,,,NHR,KVT,,0,,CONFIRMED,,,Navneet
+80,23-Jan-26,25-Jan-26,Darren Martin Smith,2,Deluxe Roome,1,2,nan,,,NHR,Driver India Private Tours,,0,,CONFIRMED,,,Kapil Bhaiya
+81,02-Feb-26,06-Feb-26,KVT/WIW/2501,4,Deluxe Roome,12,16,nan,,,NHR,KVT,,0,,CONFIRMED,,,Navneet
+82,04-Feb-26,07-Feb-26,INDTIG 030226,3,Deluxe Roome,10,12,nan,,,Vedant,INT,,0,,CONFIRMED,,,Navneet Sir
+83,16-Feb-26,20-Feb-26,KVT/WIW/0802,4,Deluxe Roome,12,16,nan,,,NHR,KVT,,0,,CONFIRMED,,,Navneet
+84,17-Feb-26,20-Feb-26,TTT 01/26,3,Deluxe Roome,10,16,nan,,,NHR,Active India,,0,,CONFIRMED,,,Navneet Sir
+85,23-Feb-26,25-Feb-26,WILDLIFE GRP 3,2,Deluxe Roome,12,24,nan,,,RAS,MAGIC INDIA,,0,,CONFIRMED,,,nan
+86,23-Feb-26,25-Feb-26,Rahul Gupta,2,Deluxe Roome,25,100,nan,,,NHR,NHR,,0,,CONFIRMED,,,Kapil Bhaiya
+87,25-Feb-26,27-Feb-26,RK4821,2,Deluxe Roome,1,2,nan,,,RAS,ODYSSEY TVL,,0,,CONFIRMED,,,nan
+88,25-Feb-26,27-Feb-26,RK4703,2,Deluxe Roome,1,2,nan,,,RAS,ODYSSEY TVL,,0,,CONFIRMED,,,nan
+89,25-Feb-26,27-Feb-26,RK 4853,2,Deluxe Roome,1,2,nan,,,RAS,ODYSSEY TOUR,,0,,CONFIRMED,,,nan
+90,02-Mar-26,06-Mar-26,KVT/WIW/2202,4,Deluxe Roome,12,16,nan,,,NHR,KVT,,0,,CONFIRMED,,,Navneet
+91,04-Mar-26,07-Mar-26,INDTIG 030326,3,Deluxe Roome,10,12,nan,,,Vedant,INT,,0,,CONFIRMED,,,Navneet Sir
+92,04-Mar-26,06-Mar-26,RK4894,2,Deluxe Roome,1,2,nan,,,RAS,ODYSSEY TVL,,0,,CONFIRMED,,,nan
+93,05-Mar-26,07-Mar-26,WILDLIFE GRP 4,2,Deluxe Roome,12,24,nan,,,RAS,MAGIC INDIA,,0,,CONFIRMED,,,nan
+94,16-Mar-26,20-Mar-26,KVT/WIW/0803,4,Deluxe Roome,12,16,nan,,,NHR,KVT,,0,,CONFIRMED,,,Navneet
+95,18-Mar-26,21-Mar-26,INDTIG 170326,3,Deluxe Roome,10,12,nan,,,Vedant,INT,,0,,CONFIRMED,,,Navneet Sir
+96,23-Mar-26,27-Mar-26,CARL DULLING,4,Deluxe Roome,1,2,nan,,,RAS,TRANS INDUS,,0,,CONFIRMED,,,nan
+97,28-Mar-26,31-Mar-26,RICHARD JAMES,3,Deluxe Roome,1,3,nan,,,RAS,BIG W HOLIDAYS,,0,,CONFIRMED,,,nan
+98,30-Mar-26,03-Apr-26,KVT/WIW/2203,4,Deluxe Roome,12,16,nan,,,NHR,KVT,,0,,CONFIRMED,,,Navneet
+99,31-Mar-26,03-Apr-26,TTT 02/26,3,Deluxe Roome,8,14,nan,,,NHR,Active India,,0,,CONFIRMED,,,Navneet Sir
+100,01-Apr-26,04-Apr-26,INDTIG 310326,3,Deluxe Roome,10,12,nan,,,Vedant,INT,,0,,CONFIRMED,,,Navneet Sir
+101,06-Apr-26,10-Apr-26,KVT/WIW/2903,4,Deluxe Roome,12,16,nan,,,NHR,KVT,,0,,CONFIRMED,,,Navneet
+102,13-Apr-26,17-Apr-26,KVT/WIW/0504,4,Deluxe Roome,12,16,nan,,,NHR,KVT,,0,,CONFIRMED,,,Navneet
+103,20-Apr-26,24-Apr-26,KVT/WIW/1204,4,Deluxe Roome,12,16,nan,,,NHR,KVT,,0,,CONFIRMED,,,Navneet
+104,22-Apr-26,25-Apr-26,INDTIG 210426,3,Deluxe Roome,10,12,nan,,,Vedant,INT,,0,,CONFIRMED,,,Navneet Sir
+105,22-Apr-26,27-Apr-26,John Vander Dol & Group,5,Deluxe Roome,8,12,nan,,,NHR,Asian Adventure,,0,,CONFIRMED,,,Navneet Sir
+106,09-May-26,15-May-26,LOTUS GRP,6,Deluxe Roome,11,19,nan,,,RAS,LOTUS TRANS,,0,,CONFIRMED,,,nan
+107,12-Oct-26,16-Oct-26,KVT/WIW/0410,4,Deluxe Roome,12,16,nan,,,NHR,KVT,,0,,CONFIRMED,,,Navneet
+108,26-Oct-26,30-Oct-26,KVT/WIW/1810,4,Deluxe Roome,12,16,nan,,,NHR,KVT,,0,,CONFIRMED,,,Navneet
+109,02-Nov-26,06-Nov-26,KVT/WIW/2510,4,Deluxe Roome,12,16,nan,,,NHR,KVT,,0,,CONFIRMED,,,Navneet
+110,09-Nov-26,13-Nov-26,KVT/WIW/0111,4,Deluxe Roome,12,16,nan,,,NHR,KVT,,0,,CONFIRMED,,,Navneet
+111,10-Nov-26,13-Nov-26,TTT 03/26,3,Deluxe Roome,10,16,nan,,,NHR,Active India,,0,,CONFIRMED,,,Navneet Sir
+112,15-Nov-26,21-Nov-26,WEI/ KATHERINE GROUP,6,Deluxe Roome,5,10,nan,,,Balvinder,Wildlife Explorer India,,0,,CONFIRMED,,,Kapil Bhaiya
+113,16-Nov-26,20-Nov-26,KVT/WIW/0811,4,Deluxe Roome,12,16,nan,,,NHR,KVT,,0,,CONFIRMED,,,Navneet
+114,19-Nov-26,21-Nov-26,WILDLIFE GRP 5,2,Deluxe Roome,12,24,nan,,,RAS,MAGIC INDIA,,0,,CONFIRMED,,,nan
+115,23-Nov-26,27-Nov-26,KVT/WIW/1511,4,Deluxe Roome,12,16,nan,,,NHR,KVT,,0,,CONFIRMED,,,Navneet
+116,30-Nov-26,04-Dec-26,KVT/WIW/2211,4,Deluxe Roome,12,16,nan,,,NHR,KVT,,0,,CONFIRMED,,,Navneet
+117,07-Dec-26,11-Dec-26,KVT/WIW/2911,4,Deluxe Roome,12,16,nan,,,NHR,KVT,,0,,CONFIRMED,,,Navneet
+118,11-Feb-26,15-Feb-26,Raju Bhai Kothari,4,Superior Room,2,4,nan,,,NHR,NHR,,0,,CONFIRMED,,,Kapil Bhaiya
+119,12-Sep-25,14-Sep-25,Butterfly,2,Deluxe Roome,21,50,nan,,,NHR,Butterfly,,0,,CONFIRMED,,,Kapil Bhaiya
